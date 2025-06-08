@@ -1,0 +1,8 @@
+# Ignore environment-specific folders
+.env/
+venv/
+__pycache__/
+*.pyc
+.idea/
+.vscode/
+car_sim/

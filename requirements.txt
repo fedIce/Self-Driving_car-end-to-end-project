@@ -1,0 +1,10 @@
+opencv-contrib-python
+numpy
+scikit-learn
+matplotlib
+tensorflow
+keras
+python-socketio==4.6.1
+flask
+eventlet
+python-engineio==3.13.2
